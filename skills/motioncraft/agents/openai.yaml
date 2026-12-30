@@ -2,12 +2,3 @@ interface:
   display_name: MotionCraft
   short_description: 为前端项目选择合适的动效库，优化交互并验证性能、移动端与无障碍体验
   default_prompt: 使用 $motioncraft 检查当前项目，选择合适的组件实现交互动效并验证。
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
-policy:
-  products:
-  - chatgpt
-  - codex
-  - api
-  - atlas
-  allow_implicit_invocation: true
